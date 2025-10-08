@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="fr">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width,initial-scale=1" />
+		<title>PAF Clicker</title>
+		<link rel="stylesheet" href="styles.css">
+	</head>
+	<body>
+		<div id="loginOverlay" class="login-overlay" aria-hidden="true">
+			<div class="login-box">
+				<h2>Connexion requise</h2>
+				<p>Tu dois te connecter avec Discord pour jouer.</p>
+				<button id="overlayLoginBtn">Login avec Discord</button>
+				<div id="overlayMsg" class="overlay-msg"></div>
+			</div>
+		</div>
+		<header>
+			<h1>PAF Clicker</h1>
+					<div class="top-controls">
+						<button id="themeBtn">Thème</button>
+						<span id="userLabel"></span>
+						<button id="loginBtn">Login avec Discord</button>
+						<button id="logoutBtn" style="display:none">Logout</button>
+						<button id="saveBtn">Sauver</button>
+						<button id="resetBtn">Réinitialiser</button>
+					</div>
+		</header>
+
+			<main class="cc-layout">
+				<div class="left-panel">
+					<div class="score-wood">
+						<div class="shop-top">PAF Clicker</div>
+						<div class="score-big"><span id="score">0</span></div>
+						<div class="cps-small">PAF/s : <span id="cps">0</span></div>
+					</div>
+
+					<div class="cookie-area">
+						<div class="cookie-ring">
+							<img id="spinner" class="cookie-img" alt="Image PAF" title="Clique pour PAF" />
+							<div id="splashContainer" class="splash-container" aria-hidden="true"></div>
+						</div>
+						<div class="per-click">+<span id="perClick">1</span> par clic</div>
+					</div>
+				</div>
+
+						<div class="production-rows">
+  <div class="row">
+    <div class="row-inner" data-row="petit-ami"></div>
+  </div>
+  <div class="row">
+    <div class="row-inner" data-row="chaussette"></div>
+  </div>
+  <div class="row">
+    <div class="row-inner" data-row="perroquet"></div>
+  </div>
+  <div class="row">
+    <div class="row-inner" data-row="usine"></div>
+  </div>
+  <div class="row">
+    <div class="row-inner" data-row="banque"></div>
+  </div>
+  <div class="row">
+    <div class="row-inner" data-row="branleur"></div>
+  </div>
+  <div class="row">
+    <div class="row-inner" data-row="paf-premium"></div>
+  </div>
+</div>
+
+
+				<aside class="shop-panel">
+					<div class="shop-wood">
+						<h2>Boutique</h2>
+						<div id="items" class="shop-items"></div>
+					</div>
+				</aside>
+			</main>
+
+		<footer>
+			<small>PAF Clicker — tout droit reserver. Sauvegarde automatique toutes les 10s. Raccourci : espace = PAF</small>
+		</footer>
+
+		<script src="script.js"></script>
+	</body>
+</html>
+ 
